@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: LockedTile
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: 1480907737200539631, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 831951763, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -438312092, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -1212869022, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 780114952, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -5176410, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -615253519, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -1729934268, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -1650747927, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -245149972, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 601022639, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -1929473679, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 1210850970, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -1342368514, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 1331905664, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -1607799561, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 702247847, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -788798718, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -1039678178, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -941281793, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -607279681, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 636617133, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -111070167, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -452767561, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 1572549237, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 1253593053, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 1954951035, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -543352571, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 569084615, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -987157546, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: -460908440, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  - {fileID: 1857062999, guid: ff734c0e541148b418b9236e691bf86e, type: 3}
+  m_MinSpeed: 1
+  m_MaxSpeed: 1
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0
