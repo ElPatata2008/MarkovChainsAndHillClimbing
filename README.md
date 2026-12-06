@@ -27,7 +27,9 @@ Con los 3 campos evaluados, se calcula el promedio ponderado de la Preferencia s
 Con clic izquierdo se puede bloquear o desbloquear celdas en el estado actual de la búsqueda. De esta forma, se puede pseudo-controlar la mutación al momento de mutar un vecino. Las celdas donde están la entrada y salida no se pueden desbloquear y quedarán en ese lugar hasta que se genere un estado aleatorio nuevo.
 
 Hay una ventana donde se pueden cambiar los pesos para algunos aspectos. Estos pesos sólo pueden ser de 0.0 a 1.0, y multiplican su aspecto correspondiente, ajustando así que tan importante es dicho valor al momento de buscar. Dependiendo de la combinación de pesos, estos pueden llegar a tener menor o mayor prioridad en la búsqueda.
-Las metas actúan como valores de referencia para el algoritmo y tienen un máximo, pero no garantizan resultados específicos en los candidatos, sino ayudan al algoritmo a buscar por ahí. El máximo no funciona como un límite obligatorio y sólo se usa para calcular el puntaje.
+Las metas actúan como valores de referencia para el algoritmo y tienen un máximo, pero no garantizan resultados específicos en los candidatos, sino ayudan al algoritmo a buscar por ahí. 
+
+> El máximo no funciona como un límite obligatorio y sólo se usa para calcular el puntaje.
 
 
 - **Meta de Enemigos** (Enemy Goal): Ayuda al algoritmo que tan cerca está de la cantidad de enemigos que desea el usuario. 20 enemigos como máximo.
@@ -50,6 +52,7 @@ El contenido consiste en una grilla de Nx12 caracteres, donde cada celda puede s
 - Plataforma (P)
 - Espina (S)
 - Aire (-).
+
 El tile de Aire se usa para evitar errores en la representación, ya que al ser una grilla de caracteres, no pueden haber caracteres nulos (null), porque al momento de ser traducidos para construirse en un Tilemap, esto puede provocar errores en la construcción. N equivale al número de columnas deseadas al generar el mapa, esta puede variar de 1 a INFINITO, y la altura de cada columna es de 12 caracteres, haciendo que cada columna equivalga a un texto de 12 caracteres.
 
 ## Aprendizaje y Generación
