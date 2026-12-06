@@ -9,6 +9,7 @@ El contenido consiste de una grilla de 10x10 caracteres, donde cada celda puede 
 - Suelo (F)
 - Enemigo a distancia (R)
 - Enemigo a cuerpo a cuerpo (M).
+
 Además se pre-generan una entrada en la parte inferior y una salida en la parte superior. Una grilla es inválida cuando no hay conexión directa desde de la salida y entrada, es decir, que el camino no sea inaccesible.
 
 ## Mutación y Evaluación
